@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Caso Linha Vermelha</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;700;900&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════
+     CAPA — "COMING SOON" STYLE
+═══════════════════════════════ -->
+<div id="cover">
+  <!-- Fundo de tijolos escuros -->
+  <div id="cover-bg"></div>
+  <!-- Luz de cima -->
+  <div id="cover-light"></div>
+
+  <!-- QUADRO CENTRAL (cork board) -->
+  <div id="cover-board">
+    <div id="cover-board-inner">
+
+      <!-- Linhas SVG vermelhas -->
+      <svg id="cover-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+
+      <!-- CARTAZ CENTRAL "CASO LINHA VERMELHA" -->
+      <div class="cover-poster" id="poster-main" style="left:50%;top:50%;transform:translate(-50%,-50%) rotate(-1deg);">
+        <div class="cp-pin cp-pin-silver" style="top:-14px;left:48%;"></div>
+        <div class="cp-stamp">INSTITUTO DE CRIMINALÍSTICA</div>
+        <div class="cp-title">CASO<br>LINHA<br>VERMELHA</div>
+        <div class="cp-rule"></div>
+        <div class="cp-sub">INVESTIGAÇÃO ATIVA · CLV-2026</div>
+        <div class="cp-detail">Mandirituba, PR · Jan–Abr 2026</div>
+        <div class="cp-mark">?</div>
+        <div class="cp-bottom">⚠ Acesso restrito a investigadores</div>
+      </div>
+
+      <!-- POLAROIDS das duplas ao redor -->
+      <div class="cover-polaroid" id="pol-alana" style="left:6%;top:8%;transform:rotate(-12deg);" data-label="Alana & Laura">
+        <div class="cp-pin cp-pin-silver" style="top:-12px;left:44%;"></div>
+        <div class="pol-photo">
+          <div class="pol-photo-inner" style="background-image:url('fotos/alana.jpg')">
+            <span class="pol-q">?</span>
+          </div>
+        </div>
+        <div class="pol-name">Alana & Laura</div>
+      </div>
+
+      <div class="cover-polaroid" id="pol-gaby" style="left:2%;top:38%;transform:rotate(-8deg);" data-label="Gaby & Bia">
+        <div class="cp-pin cp-pin-red" style="top:-12px;left:44%;"></div>
+        <div class="pol-photo">
+          <div class="pol-photo-inner" style="background-image:url('fotos/gaby.jpg')">
+            <span class="pol-q">?</span>
+          </div>
+        </div>
+        <div class="pol-name">Gaby & Bia</div>
+      </div>
+
+      <div class="cover-polaroid" id="pol-julia" style="left:6%;top:65%;transform:rotate(6deg);" data-label="Julia & Rafa">
+        <div class="cp-pin cp-pin-silver" style="top:-12px;left:44%;"></div>
+        <div class="pol-photo">
+          <div class="pol-photo-inner" style="background-image:url('fotos/julia.jpg')">
+            <span class="pol-q">?</span>
+          </div>
+        </div>
+        <div class="pol-name">Julia & Rafa</div>
+      </div>
+
+      <div class="cover-polaroid" id="pol-keth" style="right:4%;top:8%;transform:rotate(10deg);" data-label="Keth & Luan">
+        <div class="cp-pin cp-pin-red" style="top:-12px;left:44%;"></div>
+        <div class="pol-photo">
+          <div class="pol-photo-inner" style="background-image:url('fotos/keth.jpg')">
+            <span class="pol-q">?</span>
+          </div>
+        </div>
+        <div class="pol-name">Keth & Luan</div>
+      </div>
+
+      <div class="cover-polaroid" id="pol-emili" style="right:2%;top:38%;transform:rotate(-5deg);" data-label="Sofia & Emili">
+        <div class="cp-pin cp-pin-silver" style="top:-12px;left:44%;"></div>
+        <div class="pol-photo">
+          <div class="pol-photo-inner" style="background-image:url('fotos/emili.jpg')">
+            <span class="pol-q">?</span>
+          </div>
+        </div>
+        <div class="pol-name">Sofia & Emili</div>
+      </div>
+
+      <div class="cover-polaroid" id="pol-nayme" style="right:5%;top:64%;transform:rotate(8deg);" data-label="Nay & Jhulie">
+        <div class="cp-pin cp-pin-red" style="top:-12px;left:44%;"></div>
+        <div class="pol-photo">
+          <div class="pol-photo-inner" style="background-image:url('fotos/nayme.jpg')">
+            <span class="pol-q">?</span>
+          </div>
+        </div>
+        <div class="pol-name">Nay & Jhulie</div>
+      </div>
+
+      <!-- NOTAS MANUSCRITAS -->
+      <div class="cover-note" style="left:26%;top:6%;transform:rotate(3deg);">Vestígios<br>da verdade</div>
+      <div class="cover-note" style="left:58%;top:5%;transform:rotate(-4deg);">Ciência<br>revela o crime</div>
+      <div class="cover-note" style="left:20%;bottom:8%;transform:rotate(-2deg);">Quem<br>sobreviveu?</div>
+      <div class="cover-note" style="right:22%;bottom:7%;transform:rotate(5deg);">A verdade<br>está aqui.</div>
+
+    </div>
+  </div>
+
+  <!-- BOTÃO ENTRAR -->
+  <div id="cover-enter">
+    <div id="cover-enter-line"></div>
+    <button id="enter-btn" onclick="enterSite()">
+      <span class="eb-icon">🔍</span>
+      <span class="eb-text">INICIAR INVESTIGAÇÃO</span>
+    </button>
+    <div id="cover-enter-sub">Feira de Ciências · Vestígios da Verdade · 1B ADM 2k26</div>
+  </div>
+
+  <div id="madeby-cover">Made by Alana · 1B ADM 2k26</div>
+</div>
+
+<!-- ═══════════════════════════════
+     INTERIOR — MESA DE INVESTIGAÇÃO
+═══════════════════════════════ -->
+<div id="interior" style="display:none;">
+
+  <!-- HUD topo -->
+  <div id="hud">
+    <div class="hud-left">
+      <span class="hud-title">CASO LINHA VERMELHA</span>
+      <span class="hud-sep">·</span>
+      <span class="hud-sub">CLV-2026</span>
+    </div>
+    <div class="hud-center">
+      <span class="hud-prog-lbl">DOSSIÊS: <b id="hud-n">0</b>/6</span>
+      <div class="hud-bar"><div id="hud-fill"></div></div>
+    </div>
+    <div class="hud-right">
+      <span class="blink-dot"></span>
+      <span>INVESTIGAÇÃO ATIVA</span>
+    </div>
+  </div>
+
+  <!-- CENA DA MESA (perspectiva de cima) -->
+  <div id="desk-scene">
+
+    <!-- Iluminação da lanterna -->
+    <div id="lamp-glow"></div>
+    <div id="lamp-obj">
+      <div class="lamp-body"></div>
+      <div class="lamp-glass"></div>
+    </div>
+
+    <!-- DOCUMENTOS E PAPÉIS DE FUNDO (decorativos) -->
+    <div class="desk-paper dp1"></div>
+    <div class="desk-paper dp2"></div>
+    <div class="desk-paper dp3"></div>
+    <div class="desk-paper dp4"></div>
+    <div class="desk-paper dp5"></div>
+
+    <!-- LUPA decorativa -->
+    <div id="magnifier">
+      <div class="mag-ring"></div>
+      <div class="mag-lens"></div>
+      <div class="mag-handle"></div>
+    </div>
+
+    <!-- XÍCARA -->
+    <div id="cup"></div>
+
+    <!-- MARCADORES DE EVIDÊNCIA -->
+    <div class="ev-marker" style="left:18%;top:44%;">1</div>
+    <div class="ev-marker" style="right:24%;top:28%;">3</div>
+
+    <!-- SVG fios vermelhos da mesa -->
+    <svg id="desk-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+
+    <!-- ═══ CARTÕES DAS DUPLAS (polaroids clicáveis) ═══ -->
+    <div class="desk-card" id="dc-alana" data-key="alana"
+      style="left:4%;top:8%;" data-rot="-8">
+      <div class="dc-pin red"></div>
+      <div class="dc-photo" style="background-image:url('fotos/alana.jpg')"></div>
+      <div class="dc-label">Alana & Laura</div>
+      <div class="dc-topic">Introdução · Investigação Criminal</div>
+    </div>
+
+    <div class="desk-card" id="dc-gaby" data-key="gaby"
+      style="left:2%;top:42%;" data-rot="5">
+      <div class="dc-pin yellow"></div>
+      <div class="dc-photo" style="background-image:url('fotos/gaby.jpg')"></div>
+      <div class="dc-label">Gaby & Bia</div>
+      <div class="dc-topic">Perícia Biológica & DNA</div>
+    </div>
+
+    <div class="desk-card" id="dc-julia" data-key="julia"
+      style="left:22%;top:60%;" data-rot="-6">
+      <div class="dc-pin red"></div>
+      <div class="dc-photo" style="background-image:url('fotos/julia.jpg')"></div>
+      <div class="dc-label">Julia & Rafa</div>
+      <div class="dc-topic">Impressões Digitais & Evidências</div>
+    </div>
+
+    <div class="desk-card" id="dc-keth" data-key="keth"
+      style="right:3%;top:6%;" data-rot="7">
+      <div class="dc-pin yellow"></div>
+      <div class="dc-photo" style="background-image:url('fotos/keth.jpg')"></div>
+      <div class="dc-label">Keth & Luan</div>
+      <div class="dc-topic">Psicologia Criminal</div>
+    </div>
+
+    <div class="desk-card" id="dc-emili" data-key="emili"
+      style="right:2%;top:44%;" data-rot="-5">
+      <div class="dc-pin red"></div>
+      <div class="dc-photo" style="background-image:url('fotos/emili.jpg')"></div>
+      <div class="dc-label">Sofia & Emili</div>
+      <div class="dc-topic">Identificação Forense</div>
+    </div>
+
+    <div class="desk-card" id="dc-nayme" data-key="nayme"
+      style="right:22%;top:62%;" data-rot="6">
+      <div class="dc-pin yellow"></div>
+      <div class="dc-photo" style="background-image:url('fotos/nayme.jpg')"></div>
+      <div class="dc-label">Nay & Jhulie</div>
+      <div class="dc-topic">Reconstrução do Caso</div>
+    </div>
+
+    <!-- DOCUMENTO CENTRAL (laudo) -->
+    <div class="desk-doc" id="doc-center" data-key="alana"
+      style="left:50%;top:36%;transform:translate(-50%,-50%) rotate(2deg);">
+      <div class="dc-pin red" style="top:-10px;left:48%;"></div>
+      <div class="ddoc-hd">LAUDO PERICIAL · CLV-2026</div>
+      <div class="ddoc-row">Local: Av. Brasil, 447 · Mandirituba</div>
+      <div class="ddoc-row">Vítimas: 12 jovens desaparecidos</div>
+      <div class="ddoc-row">Período: Jan – Abr 2026</div>
+      <div class="ddoc-row">Status: <b style="color:#c0392b">EM ABERTO</b></div>
+      <div class="ddoc-stamp">CLASSIFICADO</div>
+    </div>
+
+    <!-- BLOCO DE NOTAS central-baixo -->
+    <div class="desk-notes" style="left:50%;top:72%;transform:translateX(-50%) rotate(-1deg);">
+      <div class="dn-line">— O fio vermelho une as vítimas</div>
+      <div class="dn-line">— Todos pertenciam ao mesmo grupo</div>
+      <div class="dn-line">— Ferimentos precisos / repetitivos</div>
+      <div class="dn-line red">— Quem sobreviveu?</div>
+    </div>
+
+    <!-- HINT -->
+    <div id="desk-hint">👆 Clique nas fotos para abrir cada dossiê</div>
+
+  </div><!-- /desk-scene -->
+
+  <div id="madeby">Made by Alana · 1B ADM 2k26</div>
+</div><!-- /interior -->
+
+<!-- ═══════════════════════════════
+     MODAL DOSSIÊ
+═══════════════════════════════ -->
+<div id="modal-ov">
+  <div id="modal">
+    <button id="modal-x" onclick="closeModal()">✕ FECHAR</button>
+    <div id="modal-badge"></div>
+    <div id="modal-inner"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
